@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: BarberHub",
+  "description": "Premium Marketplace Booking Barbershop Platform with multi-barbershop capabilities, customer booking, membership tracking, and partner dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

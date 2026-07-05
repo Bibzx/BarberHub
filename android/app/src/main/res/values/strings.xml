@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BarberHub</string>
+    <string name="title_activity_main">BarberHub</string>
+    <string name="package_name">barberhub.app</string>
+    <string name="custom_url_scheme">barberhub.app</string>
+</resources>
